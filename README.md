@@ -75,6 +75,7 @@ docker compose up -d
 - **既存1TBの取り込み** → [docs/02-external-library.md](docs/02-external-library.md)
 - **バックアップ設定（必須）** → [docs/03-backup-restore.md](docs/03-backup-restore.md)
 - **GPUでML高速化** → [docs/04-gpu-accel.md](docs/04-gpu-accel.md)
+- **Docker Desktop から Rancher Desktop へ移行** → [docs/06-rancher-desktop.md](docs/06-rancher-desktop.md)
 
 ## 更新
 
