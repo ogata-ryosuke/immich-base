@@ -76,6 +76,7 @@ docker compose up -d
 - **バックアップ設定（必須）** → [docs/03-backup-restore.md](docs/03-backup-restore.md)
 - **GPUでML高速化** → [docs/04-gpu-accel.md](docs/04-gpu-accel.md)
 - **Docker Desktop から Rancher Desktop へ移行** → [docs/06-rancher-desktop.md](docs/06-rancher-desktop.md)
+- **コンテナ停止の監視・通知／マウント起因の起動ループ対策** → [docs/07-monitoring.md](docs/07-monitoring.md)
 
 ## 更新
 
@@ -98,4 +99,8 @@ Release Notes を読んでから、更新スクリプトを使う（DBダンプ�
 | `scripts/backup-db.ps1` | Postgres の日次ダンプ |
 | `scripts/restore-db.ps1` | ダンプからの復元 |
 | `scripts/register-backup-task.ps1` | バックアップをタスクスケジューラに登録 |
+| `scripts/monitor-containers.ps1` | 全コンテナの停止/異常を Webhook 通知（自動学習） |
+| `scripts/register-monitor-task.ps1` | 監視を5分間隔でタスクスケジューラに登録 |
+| `scripts/start-immich.ps1` | マウント検証つきの安全起動（空マウントには起動しない） |
+| `scripts/register-startup-task.ps1` | 安全起動をログオン時に自動実行 |
 | `docs/` | 手順書 |
