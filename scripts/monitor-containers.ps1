@@ -7,7 +7,7 @@
 #
 # 必要な設定（.env に追記。example.env 参照）:
 #   MONITOR_WEBHOOK_URL=https://discord.com/api/webhooks/...   または Slack Incoming Webhook URL
-#   MONITOR_STATE_DIR=   （任意。状態ファイルの置き場。既定は リポジトリ直下 .monitor）
+#   MONITOR_STATE_DIR=   （任意。状態ファイルの置き場。既定は C:\immich\monitor）
 #
 # 設計メモ:
 #   - 「状態が変化した時だけ」通知する（毎回鳴らさない）。復旧時は「復旧」も送る。
